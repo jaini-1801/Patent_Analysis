@@ -1,0 +1,341 @@
+Year,Sector,Patent_Count,Dataset
+2009,Computer Science,542,Total Filing
+2010,Computer Science,2989,Total Filing
+2011,Computer Science,3340,Total Filing
+2012,Computer Science,3430,Total Filing
+2013,Computer Science,3774,Total Filing
+2014,Computer Science,3646,Total Filing
+2015,Computer Science,4772,Total Filing
+2016,Computer Science,4420,Total Filing
+2017,Computer Science,4625,Total Filing
+2018,Computer Science,5095,Total Filing
+2019,Computer Science,6446,Total Filing
+2020,Computer Science,6549,Total Filing
+2021,Computer Science,8599,Total Filing
+2022,Computer Science,11874,Total Filing
+2023,Computer Science,15645,Total Filing
+2024,Computer Science,18224,Total Filing
+2025,Computer Science,27535,Total Filing
+2009,Communication,270,Total Filing
+2010,Communication,1565,Total Filing
+2011,Communication,1793,Total Filing
+2012,Communication,2149,Total Filing
+2013,Communication,2060,Total Filing
+2014,Communication,2287,Total Filing
+2015,Communication,2526,Total Filing
+2016,Communication,2550,Total Filing
+2017,Communication,2543,Total Filing
+2018,Communication,4281,Total Filing
+2019,Communication,6325,Total Filing
+2020,Communication,6457,Total Filing
+2021,Communication,7615,Total Filing
+2022,Communication,9776,Total Filing
+2023,Communication,10156,Total Filing
+2024,Communication,10927,Total Filing
+2025,Communication,14463,Total Filing
+2009,Electronics,986,Total Filing
+2010,Electronics,3679,Total Filing
+2011,Electronics,4240,Total Filing
+2012,Electronics,3605,Total Filing
+2013,Electronics,3486,Total Filing
+2014,Electronics,3583,Total Filing
+2015,Electronics,5220,Total Filing
+2016,Electronics,5070,Total Filing
+2017,Electronics,5291,Total Filing
+2018,Electronics,4515,Total Filing
+2019,Electronics,5415,Total Filing
+2020,Electronics,5388,Total Filing
+2021,Electronics,6643,Total Filing
+2022,Electronics,7594,Total Filing
+2023,Electronics,8078,Total Filing
+2024,Electronics,10618,Total Filing
+2025,Electronics,14214,Total Filing
+2009,Electrical,644,Total Filing
+2010,Electrical,2876,Total Filing
+2011,Electrical,3539,Total Filing
+2012,Electrical,3278,Total Filing
+2013,Electrical,3134,Total Filing
+2014,Electrical,3280,Total Filing
+2015,Electrical,3347,Total Filing
+2016,Electrical,3548,Total Filing
+2017,Electrical,3821,Total Filing
+2018,Electrical,4057,Total Filing
+2019,Electrical,3961,Total Filing
+2020,Electrical,3794,Total Filing
+2021,Electrical,4149,Total Filing
+2022,Electrical,5126,Total Filing
+2023,Electrical,5554,Total Filing
+2024,Electrical,7156,Total Filing
+2025,Electrical,9668,Total Filing
+2009,Bio-Technology,562,Total Filing
+2010,Bio-Technology,2221,Total Filing
+2011,Bio-Technology,2336,Total Filing
+2012,Bio-Technology,2082,Total Filing
+2013,Bio-Technology,2041,Total Filing
+2014,Bio-Technology,2024,Total Filing
+2015,Bio-Technology,2238,Total Filing
+2016,Bio-Technology,2056,Total Filing
+2017,Bio-Technology,2299,Total Filing
+2018,Bio-Technology,2405,Total Filing
+2019,Bio-Technology,2592,Total Filing
+2020,Bio-Technology,3233,Total Filing
+2021,Bio-Technology,3575,Total Filing
+2022,Bio-Technology,4088,Total Filing
+2023,Bio-Technology,4464,Total Filing
+2024,Bio-Technology,4145,Total Filing
+2025,Bio-Technology,4422,Total Filing
+2009,Computer Science,130,Domestic Filing
+2010,Computer Science,618,Domestic Filing
+2011,Computer Science,868,Domestic Filing
+2012,Computer Science,982,Domestic Filing
+2013,Computer Science,1196,Domestic Filing
+2014,Computer Science,1310,Domestic Filing
+2015,Computer Science,1552,Domestic Filing
+2016,Computer Science,1381,Domestic Filing
+2017,Computer Science,1748,Domestic Filing
+2018,Computer Science,1954,Domestic Filing
+2019,Computer Science,2864,Domestic Filing
+2020,Computer Science,3219,Domestic Filing
+2021,Computer Science,4933,Domestic Filing
+2022,Computer Science,7975,Domestic Filing
+2023,Computer Science,10987,Domestic Filing
+2024,Computer Science,14176,Domestic Filing
+2025,Computer Science,23169,Domestic Filing
+2009,Communication,35,Domestic Filing
+2010,Communication,203,Domestic Filing
+2011,Communication,174,Domestic Filing
+2012,Communication,273,Domestic Filing
+2013,Communication,336,Domestic Filing
+2014,Communication,320,Domestic Filing
+2015,Communication,458,Domestic Filing
+2016,Communication,489,Domestic Filing
+2017,Communication,537,Domestic Filing
+2018,Communication,622,Domestic Filing
+2019,Communication,1086,Domestic Filing
+2020,Communication,1272,Domestic Filing
+2021,Communication,1788,Domestic Filing
+2022,Communication,1837,Domestic Filing
+2023,Communication,2492,Domestic Filing
+2024,Communication,2513,Domestic Filing
+2025,Communication,5631,Domestic Filing
+2009,Electronics,110,Domestic Filing
+2010,Electronics,413,Domestic Filing
+2011,Electronics,610,Domestic Filing
+2012,Electronics,541,Domestic Filing
+2013,Electronics,719,Domestic Filing
+2014,Electronics,835,Domestic Filing
+2015,Electronics,1062,Domestic Filing
+2016,Electronics,1102,Domestic Filing
+2017,Electronics,1249,Domestic Filing
+2018,Electronics,1246,Domestic Filing
+2019,Electronics,1786,Domestic Filing
+2020,Electronics,2014,Domestic Filing
+2021,Electronics,2494,Domestic Filing
+2022,Electronics,3787,Domestic Filing
+2023,Electronics,4964,Domestic Filing
+2024,Electronics,6550,Domestic Filing
+2025,Electronics,9790,Domestic Filing
+2009,Electrical,191,Domestic Filing
+2010,Electrical,614,Domestic Filing
+2011,Electrical,706,Domestic Filing
+2012,Electrical,653,Domestic Filing
+2013,Electrical,728,Domestic Filing
+2014,Electrical,933,Domestic Filing
+2015,Electrical,864,Domestic Filing
+2016,Electrical,928,Domestic Filing
+2017,Electrical,1075,Domestic Filing
+2018,Electrical,1464,Domestic Filing
+2019,Electrical,1584,Domestic Filing
+2020,Electrical,1475,Domestic Filing
+2021,Electrical,1725,Domestic Filing
+2022,Electrical,2499,Domestic Filing
+2023,Electrical,2989,Domestic Filing
+2024,Electrical,3954,Domestic Filing
+2025,Electrical,5578,Domestic Filing
+2009,Bio-Technology,131,Domestic Filing
+2010,Bio-Technology,491,Domestic Filing
+2011,Bio-Technology,547,Domestic Filing
+2012,Bio-Technology,573,Domestic Filing
+2013,Bio-Technology,534,Domestic Filing
+2014,Bio-Technology,506,Domestic Filing
+2015,Bio-Technology,670,Domestic Filing
+2016,Bio-Technology,711,Domestic Filing
+2017,Bio-Technology,761,Domestic Filing
+2018,Bio-Technology,732,Domestic Filing
+2019,Bio-Technology,892,Domestic Filing
+2020,Bio-Technology,1249,Domestic Filing
+2021,Bio-Technology,1327,Domestic Filing
+2022,Bio-Technology,1775,Domestic Filing
+2023,Bio-Technology,2165,Domestic Filing
+2024,Bio-Technology,2346,Domestic Filing
+2025,Bio-Technology,2631,Domestic Filing
+2009,Computer Science,412,International Filing
+2010,Computer Science,2371,International Filing
+2011,Computer Science,2472,International Filing
+2012,Computer Science,2448,International Filing
+2013,Computer Science,2578,International Filing
+2014,Computer Science,2336,International Filing
+2015,Computer Science,3220,International Filing
+2016,Computer Science,3039,International Filing
+2017,Computer Science,2877,International Filing
+2018,Computer Science,3141,International Filing
+2019,Computer Science,3582,International Filing
+2020,Computer Science,3330,International Filing
+2021,Computer Science,3666,International Filing
+2022,Computer Science,3899,International Filing
+2023,Computer Science,4658,International Filing
+2024,Computer Science,4048,International Filing
+2025,Computer Science,4366,International Filing
+2009,Communication,235,International Filing
+2010,Communication,1362,International Filing
+2011,Communication,1619,International Filing
+2012,Communication,1876,International Filing
+2013,Communication,1724,International Filing
+2014,Communication,1967,International Filing
+2015,Communication,2068,International Filing
+2016,Communication,2061,International Filing
+2017,Communication,2006,International Filing
+2018,Communication,3659,International Filing
+2019,Communication,5239,International Filing
+2020,Communication,5185,International Filing
+2021,Communication,5827,International Filing
+2022,Communication,7939,International Filing
+2023,Communication,7664,International Filing
+2024,Communication,8414,International Filing
+2025,Communication,8832,International Filing
+2009,Electronics,876,International Filing
+2010,Electronics,3266,International Filing
+2011,Electronics,3630,International Filing
+2012,Electronics,3064,International Filing
+2013,Electronics,2767,International Filing
+2014,Electronics,2748,International Filing
+2015,Electronics,4158,International Filing
+2016,Electronics,3968,International Filing
+2017,Electronics,4042,International Filing
+2018,Electronics,3269,International Filing
+2019,Electronics,3629,International Filing
+2020,Electronics,3374,International Filing
+2021,Electronics,4149,International Filing
+2022,Electronics,3807,International Filing
+2023,Electronics,3114,International Filing
+2024,Electronics,4068,International Filing
+2025,Electronics,4424,International Filing
+2009,Electrical,453,International Filing
+2010,Electrical,2262,International Filing
+2011,Electrical,2833,International Filing
+2012,Electrical,2625,International Filing
+2013,Electrical,2406,International Filing
+2014,Electrical,2347,International Filing
+2015,Electrical,2483,International Filing
+2016,Electrical,2620,International Filing
+2017,Electrical,2746,International Filing
+2018,Electrical,2593,International Filing
+2019,Electrical,2377,International Filing
+2020,Electrical,2319,International Filing
+2021,Electrical,2424,International Filing
+2022,Electrical,2627,International Filing
+2023,Electrical,2565,International Filing
+2024,Electrical,3202,International Filing
+2025,Electrical,4090,International Filing
+2009,Bio-Technology,431,International Filing
+2010,Bio-Technology,1730,International Filing
+2011,Bio-Technology,1789,International Filing
+2012,Bio-Technology,1509,International Filing
+2013,Bio-Technology,1507,International Filing
+2014,Bio-Technology,1518,International Filing
+2015,Bio-Technology,1568,International Filing
+2016,Bio-Technology,1345,International Filing
+2017,Bio-Technology,1538,International Filing
+2018,Bio-Technology,1673,International Filing
+2019,Bio-Technology,1700,International Filing
+2020,Bio-Technology,1984,International Filing
+2021,Bio-Technology,2248,International Filing
+2022,Bio-Technology,2313,International Filing
+2023,Bio-Technology,2299,International Filing
+2024,Bio-Technology,1799,International Filing
+2025,Bio-Technology,1791,International Filing
+2009,Computer Science,77,Granted Patents
+2010,Computer Science,252,Granted Patents
+2011,Computer Science,148,Granted Patents
+2012,Computer Science,151,Granted Patents
+2013,Computer Science,210,Granted Patents
+2014,Computer Science,260,Granted Patents
+2015,Computer Science,233,Granted Patents
+2016,Computer Science,397,Granted Patents
+2017,Computer Science,506,Granted Patents
+2018,Computer Science,564,Granted Patents
+2019,Computer Science,1043,Granted Patents
+2020,Computer Science,1150,Granted Patents
+2021,Computer Science,1547,Granted Patents
+2022,Computer Science,2453,Granted Patents
+2023,Computer Science,7576,Granted Patents
+2024,Computer Science,4662,Granted Patents
+2025,Computer Science,4216,Granted Patents
+2009,Communication,127,Granted Patents
+2010,Communication,386,Granted Patents
+2011,Communication,240,Granted Patents
+2012,Communication,211,Granted Patents
+2013,Communication,60,Granted Patents
+2014,Communication,83,Granted Patents
+2015,Communication,93,Granted Patents
+2016,Communication,164,Granted Patents
+2017,Communication,122,Granted Patents
+2018,Communication,932,Granted Patents
+2019,Communication,1598,Granted Patents
+2020,Communication,1702,Granted Patents
+2021,Communication,1801,Granted Patents
+2022,Communication,2089,Granted Patents
+2023,Communication,9913,Granted Patents
+2024,Communication,6723,Granted Patents
+2025,Communication,4045,Granted Patents
+2009,Electronics,229,Granted Patents
+2010,Electronics,640,Granted Patents
+2011,Electronics,433,Granted Patents
+2012,Electronics,419,Granted Patents
+2013,Electronics,774,Granted Patents
+2014,Electronics,1005,Granted Patents
+2015,Electronics,884,Granted Patents
+2016,Electronics,1313,Granted Patents
+2017,Electronics,1426,Granted Patents
+2018,Electronics,1247,Granted Patents
+2019,Electronics,2613,Granted Patents
+2020,Electronics,2385,Granted Patents
+2021,Electronics,2622,Granted Patents
+2022,Electronics,3343,Granted Patents
+2023,Electronics,11120,Granted Patents
+2024,Electronics,5396,Granted Patents
+2025,Electronics,2963,Granted Patents
+2009,Electrical,165,Granted Patents
+2010,Electrical,391,Granted Patents
+2011,Electrical,225,Granted Patents
+2012,Electrical,183,Granted Patents
+2013,Electrical,221,Granted Patents
+2014,Electrical,341,Granted Patents
+2015,Electrical,362,Granted Patents
+2016,Electrical,529,Granted Patents
+2017,Electrical,793,Granted Patents
+2018,Electrical,1000,Granted Patents
+2019,Electrical,2174,Granted Patents
+2020,Electrical,2276,Granted Patents
+2021,Electrical,2671,Granted Patents
+2022,Electrical,3191,Granted Patents
+2023,Electrical,8919,Granted Patents
+2024,Electrical,2606,Granted Patents
+2025,Electrical,1329,Granted Patents
+2009,Bio-Technology,161,Granted Patents
+2010,Bio-Technology,614,Granted Patents
+2011,Bio-Technology,362,Granted Patents
+2012,Bio-Technology,160,Granted Patents
+2013,Bio-Technology,250,Granted Patents
+2014,Bio-Technology,286,Granted Patents
+2015,Bio-Technology,220,Granted Patents
+2016,Bio-Technology,407,Granted Patents
+2017,Bio-Technology,668,Granted Patents
+2018,Bio-Technology,639,Granted Patents
+2019,Bio-Technology,870,Granted Patents
+2020,Bio-Technology,1013,Granted Patents
+2021,Bio-Technology,1127,Granted Patents
+2022,Bio-Technology,1473,Granted Patents
+2023,Bio-Technology,2378,Granted Patents
+2024,Bio-Technology,677,Granted Patents
+2025,Bio-Technology,443,Granted Patents
